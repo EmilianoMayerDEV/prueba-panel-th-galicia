@@ -1,0 +1,138 @@
+# Panel de edición (Pages CMS: https://app.pagescms.org). Solo se puede tocar lo que aparece aquí.
+media:
+  input: img
+  output: img
+  extensions: [jpg, jpeg, png, webp]
+
+content:
+  - name: web
+    label: Datos del negocio
+    type: file
+    path: _data/web.yml
+    fields:
+      - name: telefono
+        label: Teléfono para llamar (con +34 y sin espacios)
+        type: string
+        required: true
+      - name: telefono_visible
+        label: Teléfono tal como se ve en la web
+        type: string
+        required: true
+      - name: direccion
+        label: Dirección
+        type: string
+        required: true
+      - name: actividad
+        label: A qué os dedicáis (frase corta)
+        type: string
+      - name: horario
+        label: Horario
+        type: object
+        list: true
+        fields:
+          - name: dia
+            label: Día
+            type: string
+          - name: horas
+            label: Horas (o «Cerrado»)
+            type: string
+      - name: zonas
+        label: Zonas donde trabajáis
+        type: string
+        list: true
+
+  - name: portada
+    label: Página de inicio
+    type: file
+    path: _data/portada.yml
+    fields:
+      - name: titulo
+        label: Título grande
+        type: string
+        required: true
+      - name: fotos_cabecera
+        label: Fotos de la cabecera (4)
+        type: image
+        list: true
+      - name: sobre_titulo
+        label: «Sobre nosotros» · título
+        type: string
+      - name: sobre_texto
+        label: «Sobre nosotros» · párrafos
+        type: text
+        list: true
+      - name: sobre_foto
+        label: «Sobre nosotros» · foto
+        type: image
+      - name: razones
+        label: Por qué elegirnos (4)
+        type: object
+        list: true
+        fields:
+          - name: titulo
+            label: Título
+            type: string
+          - name: texto
+            label: Texto
+            type: text
+      - name: pasos
+        label: Así trabajamos (pasos)
+        type: object
+        list: true
+        fields:
+          - name: titulo
+            label: Paso
+            type: string
+          - name: texto
+            label: Explicación
+            type: text
+      - name: preguntas
+        label: Preguntas frecuentes
+        type: object
+        list: true
+        fields:
+          - name: pregunta
+            label: Pregunta
+            type: string
+          - name: respuesta
+            label: Respuesta
+            type: text
+      - name: cierre_titulo
+        label: Llamada final · título
+        type: string
+      - name: cierre_texto
+        label: Llamada final · texto
+        type: text
+
+  - name: servicios
+    label: Servicios y precios
+    type: file
+    path: _data/servicios.yml
+    fields:
+      - name: lista
+        label: Servicios
+        type: object
+        list: true
+        fields:
+          - name: nombre
+            label: Servicio
+            type: string
+          - name: precio
+            label: Precio (por ejemplo «desde 190 €» o «a presupuesto»)
+            type: string
+          - name: resumen
+            label: Descripción corta
+            type: text
+          - name: destacado
+            label: Mostrar en la página de inicio
+            type: boolean
+
+  - name: galeria
+    label: Galería de trabajos
+    type: file
+    path: _data/galeria.yml
+    fields:
+      - name: fotos
+        label: Fotos
+        type: image
+        list: true

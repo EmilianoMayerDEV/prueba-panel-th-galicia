@@ -1,0 +1,25 @@
+lista:
+  - nombre: "Ventanas de aluminio"
+    precio: "a presupuesto"
+    resumen: "Correderas, abatibles y oscilobatientes, con rotura de puente térmico"
+    destacado: true
+  - nombre: "Ventanas de PVC"
+    precio: "a presupuesto"
+    resumen: "Máximo aislamiento térmico y acústico para tu casa"
+    destacado: true
+  - nombre: "Cerramientos de terraza"
+    precio: "a presupuesto"
+    resumen: "Convierte la terraza en una habitación más, todo el año"
+    destacado: true
+  - nombre: "Mamparas de baño"
+    precio: "desde 190 €"
+    resumen: "Fijas, correderas o abatibles, cortadas a medida"
+    destacado: false
+  - nombre: "Puertas de calle y portales"
+    precio: "a presupuesto"
+    resumen: "Aluminio resistente, con cerradura de seguridad"
+    destacado: false
+  - nombre: "Persianas y mosquiteras"
+    precio: "desde 60 €"
+    resumen: "Instalación, motorización y reparación"
+    destacado: false
